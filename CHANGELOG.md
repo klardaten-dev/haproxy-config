@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.4
+- HAProxy 3.5.0 (released 2026-12-02): keyword data now comes from the final 3.5 manual. New in the final release and no
+  longer flagged as unknown: `unresolvable-server-fqdn`, `ssl-workaround-bogus-keylogfile`, `tune.quic.interop`,
+  `http-check`/`tcp-check set-vars-from-map`, the `jwt_verify_secret` converter and six more `http-hardening` checks
+  (`reject-forbidden-payload`, `reject-advanced-methods`, …) and the built-in `basic-web` hardening profile; `chroot`
+  accepts `opportunistic`.
+- Documentation links for keywords added in 3.3–3.5, and for newer sections, open the released 3.5 manual instead of
+  the development manual.
+
 ## 1.0.3
 Fixes found by testing on ~170 more real configs (HAProxy Data Plane API, config-parser and client-native test configs,
 Kubernetes ingress controllers, Patroni and others):

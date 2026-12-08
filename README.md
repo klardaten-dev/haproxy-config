@@ -23,8 +23,8 @@ Install: *Settings → Plugins → Marketplace → search "HAProxy Config"*.
 - **Reformat Code**: section bodies indented consistently, trailing whitespace removed; hand-aligned arguments are kept
 - Structure view, section folding, `#` commenting
 
-Keyword data is generated from the official HAProxy configuration manuals 2.6, 2.8, 3.0, 3.1, 3.2, 3.3, 3.4 and the
-current development manual (3.5-dev). It was checked against the ~370 configurations in HAProxy's own regression test suite.
+Keyword data is generated from the official HAProxy configuration manuals 2.6, 2.8, 3.0, 3.1, 3.2, 3.3, 3.4 and 3.5.
+It was checked against the ~570 configurations in HAProxy's own regression test suite (3.5.0).
 
 | Inspections | Quick documentation |
 |---|---|
